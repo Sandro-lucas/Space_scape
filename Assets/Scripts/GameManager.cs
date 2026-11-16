@@ -1,4 +1,3 @@
-
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -6,30 +5,14 @@ using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
 {
-    public static GameManager instancia
-    {
-        private set;
-        get;
-    }
-
-    // Quantidade de baterias para escapar
-    public const int BATERIAS_NECESSARIAS = 5;
-
-    // Contador de baterias coletadas
-    public int orbesColetadas = 0;
-
-    // Controle das fases
+    public static GameManager instancia { private set; get; }
+    public int orbesColetadas;
     private int fase_atual = 0;
-    private bool mudandoCena = false;
+    private bool trocandoFase = false;
 
-    [SerializeField]
-    private Text titulo;
-
-    [SerializeField]
-    private GameObject menuOpcoes;
-
-    [SerializeField]
-    private List<Fase> fases;
+    [SerializeField] private Text titulo;
+    [SerializeField] private GameObject menuOpcoes;
+    [SerializeField] private List<Fase> fases;
 
     void Awake()
     {
@@ -38,230 +21,89 @@ public class GameManager : MonoBehaviour
             Destroy(gameObject);
             return;
         }
-
         instancia = this;
-
         DontDestroyOnLoad(gameObject);
-
-        SceneManager.sceneLoaded += AoCarregarCena;
-    }
-
-    void OnDestroy()
-    {
-        if (instancia == this)
-        {
-            SceneManager.sceneLoaded -= AoCarregarCena;
-            instancia = null;
-        }
     }
 
     void Start()
     {
-        if (menuOpcoes != null)
-        {
-            menuOpcoes.SetActive(false);
-        }
-
-        AtualizarIndiceDaCena(
-            SceneManager.GetActiveScene().name
-        );
+        if (menuOpcoes != null) menuOpcoes.SetActive(false);
     }
-
-    void AoCarregarCena(
-        Scene cena,
-        LoadSceneMode modo)
-    {
-        mudandoCena = false;
-
-        AtualizarIndiceDaCena(cena.name);
-    }
-
-    void AtualizarIndiceDaCena(string nomeDaCena)
-    {
-        if (fases == null)
-            return;
-
-        for (int i = 0; i < fases.Count; i++)
-        {
-            if (fases[i] != null &&
-                fases[i].nome == nomeDaCena)
-            {
-                fase_atual = i;
-                return;
-            }
-        }
-    }
-
-    // COLETA DE BATERIAS
-
-    public void ColetarBateria()
-    {
-        if (mudandoCena)
-            return;
-
-        if (orbesColetadas >= BATERIAS_NECESSARIAS)
-            return;
-
-        orbesColetadas++;
-
-        Debug.Log(
-            "Baterias coletadas: " +
-            orbesColetadas + "/" +
-            BATERIAS_NECESSARIAS
-        );
-
-        if (orbesColetadas == BATERIAS_NECESSARIAS)
-        {
-            Debug.Log(
-                "Todas as baterias foram coletadas! " +
-                "Encontre a capsula de fuga."
-            );
-        }
-    }
-
-    // Mantido para compatibilidade com
-    // o projeto original do professor
 
     public void ColetarOrbe()
     {
-        ColetarBateria();
+        if (orbesColetadas < 5) orbesColetadas++;
+        Debug.Log("Baterias: " + orbesColetadas + "/5");
     }
 
-    // CAPSULA DE FUGA
+    public void ColetarBateria()
+    {
+        ColetarOrbe();
+    }
 
     public void TrocarDeFase()
     {
-        if (mudandoCena)
-            return;
-
-        if (orbesColetadas < BATERIAS_NECESSARIAS)
+        if (trocandoFase) return;
+        if (orbesColetadas < 5)
         {
-            int faltam =
-                BATERIAS_NECESSARIAS - orbesColetadas;
-
-            Debug.Log(
-                "A capsula precisa de mais " +
-                faltam + " bateria(s)."
-            );
-
+            Debug.Log("Ainda faltam " + (5 - orbesColetadas) + " baterias.");
             return;
         }
 
-        if (fases == null || fases.Count == 0)
+        if (fases == null || fase_atual + 1 >= fases.Count)
         {
             Vitoria();
             return;
         }
 
-        int proximaFase = fase_atual + 1;
-
-        if (proximaFase >= fases.Count)
+        string proxima = fases[fase_atual + 1].nome;
+        if (!Application.CanStreamedLevelBeLoaded(proxima))
         {
             Vitoria();
             return;
         }
 
-        if (fases[proximaFase] == null ||
-            string.IsNullOrEmpty(fases[proximaFase].nome))
-        {
-            Debug.LogError(
-                "A proxima fase nao foi configurada."
-            );
-
-            return;
-        }
-
-        mudandoCena = true;
-
-        fase_atual = proximaFase;
+        trocandoFase = true;
+        fase_atual++;
         orbesColetadas = 0;
-
-        SceneManager.LoadScene(
-            fases[fase_atual].nome
-        );
+        SceneManager.LoadScene(proxima);
+        trocandoFase = false;
     }
-
-    // DERROTA
 
     public void Derrota()
     {
-        if (mudandoCena)
-            return;
-
-        mudandoCena = true;
-
+        if (trocandoFase) return;
+        trocandoFase = true;
         orbesColetadas = 0;
-
-        Debug.Log(
-            "GAME OVER! Neil foi capturado " +
-            "pelos alienigenas."
-        );
-
-        SceneManager.LoadScene(
-            SceneManager.GetActiveScene().name
-        );
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        trocandoFase = false;
     }
-
-    // VITORIA
 
     public void Vitoria()
     {
-        if (mudandoCena)
-            return;
-
-        mudandoCena = true;
-
-        Debug.Log(
-            "VITORIA! Neil coletou as 5 baterias " +
-            "e conseguiu escapar da estacao espacial!"
-        );
-
-        // Futuramente, adicionar a tela de vitoria.
+        Debug.Log("Neil conseguiu escapar!");
     }
-
-    // TELA PRINCIPAL
 
     public void Demonstracao()
     {
-        if (titulo != null)
-        {
-            titulo.text = "SPACE ESCAPE";
-        }
+        if (titulo != null) titulo.text = "SPACE ESCAPE";
     }
-
-    // INICIAR JOGO
 
     public void IniciarJogo()
     {
-        if (mudandoCena)
-            return;
-
-        mudandoCena = true;
-
         orbesColetadas = 0;
         fase_atual = 1;
-
+        if (menuOpcoes != null) menuOpcoes.SetActive(false);
         SceneManager.LoadScene("Fase2");
     }
 
-    // MENU DE OPCOES
-
     public void MenuOpcoes()
     {
-        if (menuOpcoes != null)
-        {
-            menuOpcoes.SetActive(
-                !menuOpcoes.activeSelf
-            );
-        }
+        if (menuOpcoes != null) menuOpcoes.SetActive(!menuOpcoes.activeSelf);
     }
-
-    // SAIR DO JOGO
 
     public void SairDoJogo()
     {
-        Debug.Log("Saindo do Space Escape...");
-
         Application.Quit();
     }
 }

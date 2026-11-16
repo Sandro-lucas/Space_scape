@@ -1,71 +1,24 @@
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class DefesaIntimidacao : MonoBehaviour
 {
-    [SerializeField]
-    private float alcance = 2f;
-
-    [SerializeField]
-    private float duracao = 4f;
-
-    [SerializeField]
-    private float recarga = 10f;
-
-    private float disponivelEm;
+    [SerializeField] private float alcance = 2f;
+    [SerializeField] private float recarga = 10f;
+    private float proximoUso;
 
     void Update()
     {
-        if (Keyboard.current == null ||
-            Time.time < disponivelEm)
-            return;
+        if (Keyboard.current == null || !Keyboard.current.qKey.wasPressedThisFrame || Time.time < proximoUso) return;
 
-        if (!Keyboard.current.qKey.wasPressedThisFrame)
-            return;
-
-        Collider2D[] proximos =
-            Physics2D.OverlapCircleAll(
-                transform.position,
-                alcance
-            );
-
-        Esqueleto alvo = null;
-
-        float menorDistancia =
-            float.PositiveInfinity;
-
-        foreach (Collider2D col in proximos)
+        Collider2D[] objetos = Physics2D.OverlapCircleAll(transform.position, alcance);
+        foreach (Collider2D objeto in objetos)
         {
-            Esqueleto inimigo =
-                col.GetComponentInParent<Esqueleto>();
-
-            if (inimigo == null)
-                continue;
-
-            float distancia = Vector2.Distance(
-                transform.position,
-                inimigo.transform.position
-            );
-
-            if (distancia < menorDistancia)
-            {
-                menorDistancia = distancia;
-
-                alvo = inimigo;
-            }
+            Alieniena inimigo = objeto.GetComponentInParent<Alieniena>();
+            if (inimigo == null) continue;
+            inimigo.Paralisar(4f);
+            proximoUso = Time.time + recarga;
+            break;
         }
-
-        if (alvo == null)
-            return;
-
-        alvo.Paralisar(duracao);
-
-        disponivelEm = Time.time + recarga;
-
-        Debug.Log(
-            "Inimigo paralisado por " +
-            duracao + " segundos!"
-        );
     }
 }
