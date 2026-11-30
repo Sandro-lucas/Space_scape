@@ -94,7 +94,7 @@ public class GameManager : MonoBehaviour
         orbesColetadas = 0;
         fase_atual = 1;
         if (menuOpcoes != null) menuOpcoes.SetActive(false);
-        SceneManager.LoadScene("Fase2");
+        SceneManager.LoadScene("Fase1");
     }
 
     public void MenuOpcoes()
