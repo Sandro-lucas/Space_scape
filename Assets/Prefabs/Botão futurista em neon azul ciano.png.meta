@@ -1,0 +1,3967 @@
+fileFormatVersion: 2
+guid: 89ccea2a0e9d2d94abc3ada7234a10aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3702446174422156087
+    second: "Bot\xE3o futurista em neon azul ciano_0"
+  - first:
+      213: 861260990165711567
+    second: "Bot\xE3o futurista em neon azul ciano_1"
+  - first:
+      213: -273306339418008746
+    second: "Bot\xE3o futurista em neon azul ciano_2"
+  - first:
+      213: 1965652279091441942
+    second: "Bot\xE3o futurista em neon azul ciano_3"
+  - first:
+      213: -3546183040432695995
+    second: "Bot\xE3o futurista em neon azul ciano_4"
+  - first:
+      213: -8485691615645827492
+    second: "Bot\xE3o futurista em neon azul ciano_5"
+  - first:
+      213: -956467582246264757
+    second: "Bot\xE3o futurista em neon azul ciano_6"
+  - first:
+      213: 4244578320275218316
+    second: "Bot\xE3o futurista em neon azul ciano_7"
+  - first:
+      213: -1747322396677378522
+    second: "Bot\xE3o futurista em neon azul ciano_8"
+  - first:
+      213: -2222572625518804793
+    second: "Bot\xE3o futurista em neon azul ciano_9"
+  - first:
+      213: 5214229813991226695
+    second: "Bot\xE3o futurista em neon azul ciano_10"
+  - first:
+      213: -5116597089518052092
+    second: "Bot\xE3o futurista em neon azul ciano_11"
+  - first:
+      213: 6432344240834124003
+    second: "Bot\xE3o futurista em neon azul ciano_12"
+  - first:
+      213: -4512938356624772715
+    second: "Bot\xE3o futurista em neon azul ciano_13"
+  - first:
+      213: 1406814283778039341
+    second: "Bot\xE3o futurista em neon azul ciano_14"
+  - first:
+      213: 2614010615028977777
+    second: "Bot\xE3o futurista em neon azul ciano_15"
+  - first:
+      213: 6577570009658669668
+    second: "Bot\xE3o futurista em neon azul ciano_16"
+  - first:
+      213: -1383495522925310546
+    second: "Bot\xE3o futurista em neon azul ciano_17"
+  - first:
+      213: 4279638336187138097
+    second: "Bot\xE3o futurista em neon azul ciano_18"
+  - first:
+      213: 680752220386670603
+    second: "Bot\xE3o futurista em neon azul ciano_19"
+  - first:
+      213: -786567429444320923
+    second: "Bot\xE3o futurista em neon azul ciano_20"
+  - first:
+      213: 533187279695959836
+    second: "Bot\xE3o futurista em neon azul ciano_21"
+  - first:
+      213: 6614838141577751901
+    second: "Bot\xE3o futurista em neon azul ciano_22"
+  - first:
+      213: -4166579123955824628
+    second: "Bot\xE3o futurista em neon azul ciano_23"
+  - first:
+      213: 7822129972997883860
+    second: "Bot\xE3o futurista em neon azul ciano_24"
+  - first:
+      213: -5962093487668554815
+    second: "Bot\xE3o futurista em neon azul ciano_25"
+  - first:
+      213: -6409388516179556390
+    second: "Bot\xE3o futurista em neon azul ciano_26"
+  - first:
+      213: -3199172470839080043
+    second: "Bot\xE3o futurista em neon azul ciano_27"
+  - first:
+      213: 1352351725545295724
+    second: "Bot\xE3o futurista em neon azul ciano_28"
+  - first:
+      213: -7108366885245866869
+    second: "Bot\xE3o futurista em neon azul ciano_29"
+  - first:
+      213: 7609381090350078462
+    second: "Bot\xE3o futurista em neon azul ciano_30"
+  - first:
+      213: -4146430815950525076
+    second: "Bot\xE3o futurista em neon azul ciano_31"
+  - first:
+      213: -3567637736480826334
+    second: "Bot\xE3o futurista em neon azul ciano_32"
+  - first:
+      213: -2172326983460034066
+    second: "Bot\xE3o futurista em neon azul ciano_33"
+  - first:
+      213: 4704977238407235334
+    second: "Bot\xE3o futurista em neon azul ciano_34"
+  - first:
+      213: -4760282741788776896
+    second: "Bot\xE3o futurista em neon azul ciano_35"
+  - first:
+      213: -3689552585142510411
+    second: "Bot\xE3o futurista em neon azul ciano_36"
+  - first:
+      213: 1414860488473649103
+    second: "Bot\xE3o futurista em neon azul ciano_37"
+  - first:
+      213: 8559503092578768118
+    second: "Bot\xE3o futurista em neon azul ciano_38"
+  - first:
+      213: -8048939056427468782
+    second: "Bot\xE3o futurista em neon azul ciano_39"
+  - first:
+      213: 722806488229857008
+    second: "Bot\xE3o futurista em neon azul ciano_40"
+  - first:
+      213: -2058341100755009388
+    second: "Bot\xE3o futurista em neon azul ciano_41"
+  - first:
+      213: -8326653011536430451
+    second: "Bot\xE3o futurista em neon azul ciano_42"
+  - first:
+      213: 6337497092514466712
+    second: "Bot\xE3o futurista em neon azul ciano_43"
+  - first:
+      213: 5069423825790501096
+    second: "Bot\xE3o futurista em neon azul ciano_44"
+  - first:
+      213: 2716596791177631006
+    second: "Bot\xE3o futurista em neon azul ciano_45"
+  - first:
+      213: 4419698045450709123
+    second: "Bot\xE3o futurista em neon azul ciano_46"
+  - first:
+      213: 4396128666699980335
+    second: "Bot\xE3o futurista em neon azul ciano_47"
+  - first:
+      213: -4110222318908509028
+    second: "Bot\xE3o futurista em neon azul ciano_48"
+  - first:
+      213: -1369769153020810488
+    second: "Bot\xE3o futurista em neon azul ciano_49"
+  - first:
+      213: 4056826734836085007
+    second: "Bot\xE3o futurista em neon azul ciano_50"
+  - first:
+      213: -1412912058444950486
+    second: "Bot\xE3o futurista em neon azul ciano_51"
+  - first:
+      213: 4061209090690524975
+    second: "Bot\xE3o futurista em neon azul ciano_52"
+  - first:
+      213: 3948267917646768483
+    second: "Bot\xE3o futurista em neon azul ciano_53"
+  - first:
+      213: -8066009070231746700
+    second: "Bot\xE3o futurista em neon azul ciano_54"
+  - first:
+      213: 7988634937585861677
+    second: "Bot\xE3o futurista em neon azul ciano_55"
+  - first:
+      213: -8603269837808408958
+    second: "Bot\xE3o futurista em neon azul ciano_56"
+  - first:
+      213: 868318508457833844
+    second: "Bot\xE3o futurista em neon azul ciano_57"
+  - first:
+      213: 5068898349422016227
+    second: "Bot\xE3o futurista em neon azul ciano_58"
+  - first:
+      213: -1264955467820220499
+    second: "Bot\xE3o futurista em neon azul ciano_59"
+  - first:
+      213: -2754183067386025863
+    second: "Bot\xE3o futurista em neon azul ciano_60"
+  - first:
+      213: -2076631803487994992
+    second: "Bot\xE3o futurista em neon azul ciano_61"
+  - first:
+      213: -3566524449175229474
+    second: "Bot\xE3o futurista em neon azul ciano_62"
+  - first:
+      213: -1076475161728020118
+    second: "Bot\xE3o futurista em neon azul ciano_63"
+  - first:
+      213: 1308030361430016051
+    second: "Bot\xE3o futurista em neon azul ciano_64"
+  - first:
+      213: 8075192591938362186
+    second: "Bot\xE3o futurista em neon azul ciano_65"
+  - first:
+      213: 1329907928054450747
+    second: "Bot\xE3o futurista em neon azul ciano_66"
+  - first:
+      213: -4366317565018148617
+    second: "Bot\xE3o futurista em neon azul ciano_67"
+  - first:
+      213: -1542569893200368684
+    second: "Bot\xE3o futurista em neon azul ciano_68"
+  - first:
+      213: 5593110209143026564
+    second: "Bot\xE3o futurista em neon azul ciano_69"
+  - first:
+      213: 5055764273663963839
+    second: "Bot\xE3o futurista em neon azul ciano_70"
+  - first:
+      213: 6874029588840372207
+    second: "Bot\xE3o futurista em neon azul ciano_71"
+  - first:
+      213: 9138726683601153496
+    second: "Bot\xE3o futurista em neon azul ciano_72"
+  - first:
+      213: 309097310500399522
+    second: "Bot\xE3o futurista em neon azul ciano_73"
+  - first:
+      213: -6641259565198773470
+    second: "Bot\xE3o futurista em neon azul ciano_74"
+  - first:
+      213: -3055026194340433472
+    second: "Bot\xE3o futurista em neon azul ciano_75"
+  - first:
+      213: 2915943851993757327
+    second: "Bot\xE3o futurista em neon azul ciano_76"
+  - first:
+      213: 3839922863945459517
+    second: "Bot\xE3o futurista em neon azul ciano_77"
+  - first:
+      213: 9023723507429203074
+    second: "Bot\xE3o futurista em neon azul ciano_78"
+  - first:
+      213: -5985074672580594989
+    second: "Bot\xE3o futurista em neon azul ciano_79"
+  - first:
+      213: 246723859775759763
+    second: "Bot\xE3o futurista em neon azul ciano_80"
+  - first:
+      213: -4488073345914767984
+    second: "Bot\xE3o futurista em neon azul ciano_81"
+  - first:
+      213: 7969516099382588154
+    second: "Bot\xE3o futurista em neon azul ciano_82"
+  - first:
+      213: -8092119052571739232
+    second: "Bot\xE3o futurista em neon azul ciano_83"
+  - first:
+      213: -4413331815676064413
+    second: "Bot\xE3o futurista em neon azul ciano_84"
+  - first:
+      213: 8057988678679678474
+    second: "Bot\xE3o futurista em neon azul ciano_85"
+  - first:
+      213: 1571955800160806373
+    second: "Bot\xE3o futurista em neon azul ciano_86"
+  - first:
+      213: -7720720785051167772
+    second: "Bot\xE3o futurista em neon azul ciano_87"
+  - first:
+      213: -9014830292832479013
+    second: "Bot\xE3o futurista em neon azul ciano_88"
+  - first:
+      213: 1082587984839110916
+    second: "Bot\xE3o futurista em neon azul ciano_89"
+  - first:
+      213: -2029944239152911552
+    second: "Bot\xE3o futurista em neon azul ciano_90"
+  - first:
+      213: -5157959175631276504
+    second: "Bot\xE3o futurista em neon azul ciano_91"
+  - first:
+      213: -5994148527128506204
+    second: "Bot\xE3o futurista em neon azul ciano_92"
+  - first:
+      213: -1612374347672973155
+    second: "Bot\xE3o futurista em neon azul ciano_93"
+  - first:
+      213: -7844841046138034974
+    second: "Bot\xE3o futurista em neon azul ciano_94"
+  - first:
+      213: 5558183107091962239
+    second: "Bot\xE3o futurista em neon azul ciano_95"
+  - first:
+      213: 8573411009452142959
+    second: "Bot\xE3o futurista em neon azul ciano_96"
+  - first:
+      213: 2369397032847360244
+    second: "Bot\xE3o futurista em neon azul ciano_97"
+  - first:
+      213: -7176391380327707824
+    second: "Bot\xE3o futurista em neon azul ciano_98"
+  - first:
+      213: -8164414576831203097
+    second: "Bot\xE3o futurista em neon azul ciano_99"
+  - first:
+      213: -2866819720352231048
+    second: "Bot\xE3o futurista em neon azul ciano_100"
+  - first:
+      213: 1876842030276863261
+    second: "Bot\xE3o futurista em neon azul ciano_101"
+  - first:
+      213: 1780108371129674280
+    second: "Bot\xE3o futurista em neon azul ciano_102"
+  - first:
+      213: -6200814096890050390
+    second: "Bot\xE3o futurista em neon azul ciano_103"
+  - first:
+      213: -2520877092518549265
+    second: "Bot\xE3o futurista em neon azul ciano_104"
+  - first:
+      213: -2243807945824408134
+    second: "Bot\xE3o futurista em neon azul ciano_105"
+  - first:
+      213: 1734911007488786825
+    second: "Bot\xE3o futurista em neon azul ciano_106"
+  - first:
+      213: -4617548636859864411
+    second: "Bot\xE3o futurista em neon azul ciano_107"
+  - first:
+      213: -3292184241247092676
+    second: "Bot\xE3o futurista em neon azul ciano_108"
+  - first:
+      213: 8532972393286179101
+    second: "Bot\xE3o futurista em neon azul ciano_109"
+  - first:
+      213: 1469398346695447712
+    second: "Bot\xE3o futurista em neon azul ciano_110"
+  - first:
+      213: 4854958923633761612
+    second: "Bot\xE3o futurista em neon azul ciano_111"
+  - first:
+      213: -6146527270593149291
+    second: "Bot\xE3o futurista em neon azul ciano_112"
+  - first:
+      213: -6730925261702769339
+    second: "Bot\xE3o futurista em neon azul ciano_113"
+  - first:
+      213: -7891228175590330254
+    second: "Bot\xE3o futurista em neon azul ciano_114"
+  - first:
+      213: 4099172568383515347
+    second: "Bot\xE3o futurista em neon azul ciano_115"
+  - first:
+      213: -7471806939723522063
+    second: "Bot\xE3o futurista em neon azul ciano_116"
+  - first:
+      213: -5737626943065336086
+    second: "Bot\xE3o futurista em neon azul ciano_117"
+  - first:
+      213: 8988983232769438968
+    second: "Bot\xE3o futurista em neon azul ciano_118"
+  - first:
+      213: -6681157279646174708
+    second: "Bot\xE3o futurista em neon azul ciano_119"
+  - first:
+      213: 2629591704205269654
+    second: "Bot\xE3o futurista em neon azul ciano_120"
+  - first:
+      213: -5285571628335974283
+    second: "Bot\xE3o futurista em neon azul ciano_121"
+  - first:
+      213: 6666533882060066751
+    second: "Bot\xE3o futurista em neon azul ciano_122"
+  - first:
+      213: -1541340752537366121
+    second: "Bot\xE3o futurista em neon azul ciano_123"
+  - first:
+      213: 5711356339299577539
+    second: "Bot\xE3o futurista em neon azul ciano_124"
+  - first:
+      213: 9193449582944619176
+    second: "Bot\xE3o futurista em neon azul ciano_125"
+  - first:
+      213: 1852056011321576011
+    second: "Bot\xE3o futurista em neon azul ciano_126"
+  - first:
+      213: 4160141167688637261
+    second: "Bot\xE3o futurista em neon azul ciano_127"
+  - first:
+      213: 6842208249317550388
+    second: "Bot\xE3o futurista em neon azul ciano_128"
+  - first:
+      213: 7396491340898064071
+    second: "Bot\xE3o futurista em neon azul ciano_129"
+  - first:
+      213: 8437489796165010064
+    second: "Bot\xE3o futurista em neon azul ciano_130"
+  - first:
+      213: -4064314839642387755
+    second: "Bot\xE3o futurista em neon azul ciano_131"
+  - first:
+      213: -6978663721636044701
+    second: "Bot\xE3o futurista em neon azul ciano_132"
+  - first:
+      213: 6776643802403673009
+    second: "Bot\xE3o futurista em neon azul ciano_133"
+  - first:
+      213: -129722728344273392
+    second: "Bot\xE3o futurista em neon azul ciano_134"
+  - first:
+      213: 8240485237498316991
+    second: "Bot\xE3o futurista em neon azul ciano_135"
+  - first:
+      213: 6894996350075303058
+    second: "Bot\xE3o futurista em neon azul ciano_136"
+  - first:
+      213: -5507296717477046396
+    second: "Bot\xE3o futurista em neon azul ciano_137"
+  - first:
+      213: 5212732131001647142
+    second: "Bot\xE3o futurista em neon azul ciano_138"
+  - first:
+      213: -8676636100013730502
+    second: "Bot\xE3o futurista em neon azul ciano_139"
+  - first:
+      213: -294902099888650270
+    second: "Bot\xE3o futurista em neon azul ciano_140"
+  - first:
+      213: -6592319836861143775
+    second: "Bot\xE3o futurista em neon azul ciano_141"
+  - first:
+      213: 4374249361021717564
+    second: "Bot\xE3o futurista em neon azul ciano_142"
+  - first:
+      213: 8140921107870460446
+    second: "Bot\xE3o futurista em neon azul ciano_143"
+  - first:
+      213: 6643103716953201711
+    second: "Bot\xE3o futurista em neon azul ciano_144"
+  - first:
+      213: -6429229916084919187
+    second: "Bot\xE3o futurista em neon azul ciano_145"
+  - first:
+      213: -3290261617588074487
+    second: "Bot\xE3o futurista em neon azul ciano_146"
+  - first:
+      213: 6508276624738284711
+    second: "Bot\xE3o futurista em neon azul ciano_147"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_0"
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 677
+        width: 185
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733cf62ed2bb16330800000000000000
+      internalID: 3702446174422156087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_1"
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 782
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca7ab1be40d3fb00800000000000000
+      internalID: 861260990165711567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_2"
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 741
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65390241555053cf0800000000000000
+      internalID: -273306339418008746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_3"
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 675
+        width: 57
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611be275556674b10800000000000000
+      internalID: 1965652279091441942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_4"
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 654
+        width: 340
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5459e7e205d69cec0800000000000000
+      internalID: -3546183040432695995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_5"
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 733
+        width: 125
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e7be74f64cc3a80800000000000000
+      internalID: -8485691615645827492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_6"
+      rect:
+        serializedVersion: 2
+        x: 1447
+        y: 729
+        width: 89
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40e8013dc1f9b2f0800000000000000
+      internalID: -956467582246264757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_7"
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 729
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f14595e75c7ea30800000000000000
+      internalID: 4244578320275218316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_8"
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 737
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ee5f5b98340c7e0800000000000000
+      internalID: -1747322396677378522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_9"
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 742
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0c17809f5d721e0800000000000000
+      internalID: -2222572625518804793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_10"
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 751
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74db230c36aac5840800000000000000
+      internalID: 5214229813991226695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_11"
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 760
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d9a745e023ef8b0800000000000000
+      internalID: -5116597089518052092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_12"
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 727
+        width: 15
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e892fbc107444950800000000000000
+      internalID: 6432344240834124003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_13"
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 733
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5913528a972de51c0800000000000000
+      internalID: -4512938356624772715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_14"
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 758
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e19813322068310800000000000000
+      internalID: 1406814283778039341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_15"
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 745
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17017e30ec4d64420800000000000000
+      internalID: 2614010615028977777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_16"
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 648
+        width: 142
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ab7f60319384b50800000000000000
+      internalID: 6577570009658669668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_17"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 741
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead81b7e626dccce0800000000000000
+      internalID: -1383495522925310546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_18"
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 703
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130049b6464546b30800000000000000
+      internalID: 4279638336187138097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_19"
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 683
+        width: 29
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08b434a984827900800000000000000
+      internalID: 680752220386670603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_20"
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 662
+        width: 49
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5614410271d8515f0800000000000000
+      internalID: -786567429444320923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_21"
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 749
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17d8058103466700800000000000000
+      internalID: 533187279695959836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_22"
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 711
+        width: 25
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d627b2e30accb50800000000000000
+      internalID: 6614838141577751901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_23"
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 683
+        width: 59
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c080e0cbc565d26c0800000000000000
+      internalID: -4166579123955824628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_24"
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 687
+        width: 21
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7897b54c9cd8c60800000000000000
+      internalID: 7822129972997883860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_25"
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 719
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c398ddbf83624da0800000000000000
+      internalID: -5962093487668554815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_26"
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 741
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad746a95a174d07a0800000000000000
+      internalID: -6409388516179556390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_27"
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 671
+        width: 167
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b8d6476914a93d0800000000000000
+      internalID: -3199172470839080043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_28"
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 723
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f8384bab484c210800000000000000
+      internalID: 1352351725545295724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_29"
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 729
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c25c7caf10a5d90800000000000000
+      internalID: -7108366885245866869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_30"
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 660
+        width: 106
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef914e219c3f99960800000000000000
+      internalID: 7609381090350078462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_31"
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 727
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d2981442be476c0800000000000000
+      internalID: -4146430815950525076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_32"
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 697
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c18cd71643d7ec0800000000000000
+      internalID: -3567637736480826334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_33"
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 726
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee96ed63e185ad1e0800000000000000
+      internalID: -2172326983460034066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_34"
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 693
+        width: 86
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607cf8bcedf6b4140800000000000000
+      internalID: 4704977238407235334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_35"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 681
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046e141411410fdb0800000000000000
+      internalID: -4760282741788776896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_36"
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 675
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bcd47ec8731cccc0800000000000000
+      internalID: -3689552585142510411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_37"
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 703
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf15363e1892a310800000000000000
+      internalID: 1414860488473649103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_38"
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 679
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4d30766b679c670800000000000000
+      internalID: 8559503092578768118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_39"
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 707
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2187fd2c29c6c4090800000000000000
+      internalID: -8048939056427468782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_40"
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 705
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6c944ebace70a00800000000000000
+      internalID: 722806488229857008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_41"
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 658
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49049e6acad4f63e0800000000000000
+      internalID: -2058341100755009388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_42"
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 684
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a3f67d339c17c80800000000000000
+      internalID: -8326653011536430451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_43"
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 660
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89b4564370053f750800000000000000
+      internalID: 6337497092514466712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_44"
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 660
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e005205c163a5640800000000000000
+      internalID: 5069423825790501096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_45"
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 660
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15db10736a43b520800000000000000
+      internalID: 2716596791177631006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_46"
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 681
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388e39da4fbe55d30800000000000000
+      internalID: 4419698045450709123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_47"
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 679
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e509d0bbf220d30800000000000000
+      internalID: 4396128666699980335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_48"
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 662
+        width: 84
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94739de39e85f6c0800000000000000
+      internalID: -4110222318908509028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_49"
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 681
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b28e1763a9dfce0800000000000000
+      internalID: -1369769153020810488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_50"
+      rect:
+        serializedVersion: 2
+        x: 1534
+        y: 687
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01763ddb6ebc4830800000000000000
+      internalID: 4056826734836085007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_51"
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 662
+        width: 46
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24d58108f3546ce0800000000000000
+      internalID: -1412912058444950486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_52"
+      rect:
+        serializedVersion: 2
+        x: 1787
+        y: 671
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f27223996205c5830800000000000000
+      internalID: 4061209090690524975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_53"
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 669
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369286590c01bc630800000000000000
+      internalID: 3948267917646768483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_54"
+      rect:
+        serializedVersion: 2
+        x: 1893
+        y: 668
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47702c57c77cf0090800000000000000
+      internalID: -8066009070231746700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_55"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 658
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24841f66255dde60800000000000000
+      internalID: 7988634937585861677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_56"
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 600
+        width: 42
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286e8922aab0b9880800000000000000
+      internalID: -8603269837808408958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_57"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 0
+        width: 1883
+        height: 668
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 475b6883513ec0c00800000000000000
+      internalID: 868318508457833844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_58"
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 653
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6fcdf4138585640800000000000000
+      internalID: 5068898349422016227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_59"
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 666
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf33eb34b9f17ee0800000000000000
+      internalID: -1264955467820220499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_60"
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 656
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9786f0ea71d27c9d0800000000000000
+      internalID: -2754183067386025863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_61"
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 648
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09bb1df80625e23e0800000000000000
+      internalID: -2076631803487994992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_62"
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 648
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb2a24e8e8218ec0800000000000000
+      internalID: -3566524449175229474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_63"
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 629
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a619ba73b879f01f0800000000000000
+      internalID: -1076475161728020118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_64"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 620
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3304678feae072210800000000000000
+      internalID: 1308030361430016051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_65"
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 620
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b1a5fc0e8d01070800000000000000
+      internalID: 8075192591938362186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_66"
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 549
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a49a3e638c47210800000000000000
+      internalID: 1329907928054450747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_67"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 444
+        width: 60
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f07b80fe49b763c0800000000000000
+      internalID: -4366317565018148617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_68"
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 586
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db6492ead0b79ae0800000000000000
+      internalID: -1542569893200368684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_69"
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 578
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483b4950a18be9d40800000000000000
+      internalID: 5593110209143026564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_70"
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 559
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2f9dff1dea92640800000000000000
+      internalID: 5055764273663963839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_71"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 261
+        width: 35
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7da5aad75756f50800000000000000
+      internalID: 6874029588840372207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_72"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 217
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd2e6bef7743de70800000000000000
+      internalID: 9138726683601153496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_73"
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 223
+        width: 50
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9a761cd522a4400800000000000000
+      internalID: 309097310500399522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_74"
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 263
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2237923cc9185d3a0800000000000000
+      internalID: -6641259565198773470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_75"
+      rect:
+        serializedVersion: 2
+        x: 1975
+        y: 261
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c133daccdd5a95d0800000000000000
+      internalID: -3055026194340433472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_76"
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 207
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f86721beb73877820800000000000000
+      internalID: 2915943851993757327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_77"
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 196
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37ae5eff752a4530800000000000000
+      internalID: 3839922863945459517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_78"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 128
+        width: 54
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cd8a368b4ba3d70800000000000000
+      internalID: 9023723507429203074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_79"
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 94
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d275aaab4eb0fca0800000000000000
+      internalID: -5985074672580594989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_80"
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 126
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3952c831b0a8c6300800000000000000
+      internalID: 246723859775759763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_81"
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 132
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095f9da121927b1c0800000000000000
+      internalID: -4488073345914767984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_82"
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 112
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2b4770ba8699e60800000000000000
+      internalID: 7969516099382588154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_83"
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 110
+        width: 55
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab7a47789403bf80800000000000000
+      internalID: -8092119052571739232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_84"
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 124
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36dc2b2b812b0c2c0800000000000000
+      internalID: -4413331815676064413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_85"
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 110
+        width: 74
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e42dc920ab3df60800000000000000
+      internalID: 8057988678679678474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_86"
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 114
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5233fb875b0d510800000000000000
+      internalID: 1571955800160806373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_87"
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 112
+        width: 46
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3dc052a5d7ad490800000000000000
+      internalID: -7720720785051167772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_88"
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 109
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd81a4d7c93e4e280800000000000000
+      internalID: -9014830292832479013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_89"
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 128
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401f0725900260f00800000000000000
+      internalID: 1082587984839110916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_90"
+      rect:
+        serializedVersion: 2
+        x: 1667
+        y: 130
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ba077387034d3e0800000000000000
+      internalID: -2029944239152911552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_91"
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 134
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826f782357f3b68b0800000000000000
+      internalID: -5157959175631276504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_92"
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 130
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a013954ca180dca0800000000000000
+      internalID: -5994148527128506204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_93"
+      rect:
+        serializedVersion: 2
+        x: 1747
+        y: 130
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d901002d212bf99e0800000000000000
+      internalID: -1612374347672973155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_94"
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 114
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4e98dd1a6812390800000000000000
+      internalID: -7844841046138034974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_95"
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 106
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f791bce5612a22d40800000000000000
+      internalID: 5558183107091962239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_96"
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 98
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6171d3a3efdaf670800000000000000
+      internalID: 8573411009452142959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_97"
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 33
+        width: 162
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f04bba3c0ac1e020800000000000000
+      internalID: 2369397032847360244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_98"
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 110
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b446ecf06586c90800000000000000
+      internalID: -7176391380327707824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_99"
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 104
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e874f4033c22be80800000000000000
+      internalID: -8164414576831203097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_100"
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 108
+        width: 48
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871125547a20738d0800000000000000
+      internalID: -2866819720352231048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_101"
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 114
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15ec22f1e1eb0a10800000000000000
+      internalID: 1876842030276863261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_102"
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a22e2d12734b810800000000000000
+      internalID: 1780108371129674280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_103"
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 112
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa842a4ae6842f9a0800000000000000
+      internalID: -6200814096890050390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_104"
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 112
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8230af3ab040dd0800000000000000
+      internalID: -2520877092518549265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_105"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 79
+        width: 49
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdefecbf846cd0e0800000000000000
+      internalID: -2243807945824408134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_106"
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 94
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981c84e8e54a31810800000000000000
+      internalID: 1734911007488786825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_107"
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 90
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aae0e6cafb2befb0800000000000000
+      internalID: -4617548636859864411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_108"
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 96
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30045510efcf42d0800000000000000
+      internalID: -3292184241247092676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_109"
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 96
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19990c9e253b6670800000000000000
+      internalID: 8532972393286179101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_110"
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 98
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a41458d20a546410800000000000000
+      internalID: 1469398346695447712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_111"
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 78
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d9d4a1b67406340800000000000000
+      internalID: 4854958923633761612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_112"
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 94
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5964b0a530623baa0800000000000000
+      internalID: -6146527270593149291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_113"
+      rect:
+        serializedVersion: 2
+        x: 1249
+        y: 96
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545d08ee223f692a0800000000000000
+      internalID: -6730925261702769339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_114"
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 96
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2707268a8c9bc7290800000000000000
+      internalID: -7891228175590330254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_115"
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 96
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da668b8bbf23e830800000000000000
+      internalID: 4099172568383515347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_116"
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 98
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff1b77fc2fce4890800000000000000
+      internalID: -7471806939723522063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_117"
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 70
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae651ecc1badf50b0800000000000000
+      internalID: -5737626943065336086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_118"
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 64
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f43a21ef984fbc70800000000000000
+      internalID: 8988983232769438968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_119"
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 74
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02bc2a3ad2c743a0800000000000000
+      internalID: -6681157279646174708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_120"
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 64
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a187909bf2e7420800000000000000
+      internalID: 2629591704205269654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_121"
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 31
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578b622bb90e5a6b0800000000000000
+      internalID: -5285571628335974283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_122"
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 43
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfcb43be39448c50800000000000000
+      internalID: 6666533882060066751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_123"
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 60
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7915d2f70ce0c9ae0800000000000000
+      internalID: -1541340752537366121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_124"
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 54
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce60ad9450d24f40800000000000000
+      internalID: 5711356339299577539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_125"
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 34
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa80ebcfa1b59f70800000000000000
+      internalID: 9193449582944619176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_126"
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 64
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a03f23123d3b910800000000000000
+      internalID: 1852056011321576011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_127"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 82
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b5f83c95acbb930800000000000000
+      internalID: 4160141167688637261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_128"
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 47
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439e1d3b62864fe50800000000000000
+      internalID: 6842208249317550388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_129"
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 54
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c65b7eafad95a660800000000000000
+      internalID: 7396491340898064071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_130"
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 46
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0920660144cf71570800000000000000
+      internalID: 8437489796165010064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_131"
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 41
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da44cfdf27a897c0800000000000000
+      internalID: -4064314839642387755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_132"
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 27
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3606af8d15ec62f90800000000000000
+      internalID: -6978663721636044701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_133"
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 29
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b39f9352a97b0e50800000000000000
+      internalID: 6776643802403673009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_134"
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 43
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ebeb9add1233ef0800000000000000
+      internalID: -129722728344273392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_135"
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 29
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb800fdd9a51c5270800000000000000
+      internalID: 8240485237498316991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_136"
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 27
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2947add26a2ffaf50800000000000000
+      internalID: 6894996350075303058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_137"
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 33
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4871b1a70d62293b0800000000000000
+      internalID: -5507296717477046396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_138"
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 37
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6204e914148575840800000000000000
+      internalID: 5212732131001647142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_139"
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35d9551075669780800000000000000
+      internalID: -8676636100013730502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_140"
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 33
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7ce944a1c48ebf0800000000000000
+      internalID: -294902099888650270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_141"
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 27
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125612639006384a0800000000000000
+      internalID: -6592319836861143775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_142"
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 35
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ccdaa3e9474bc30800000000000000
+      internalID: 4374249361021717564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_143"
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 23
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a291b7d9c5af070800000000000000
+      internalID: 8140921107870460446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_144"
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 15
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c921742ab013c50800000000000000
+      internalID: 6643103716953201711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_145"
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 25
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64a1707479c6c6a0800000000000000
+      internalID: -6429229916084919187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_146"
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9088f89cd74a652d0800000000000000
+      internalID: -3290261617588074487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Bot\xE3o futurista em neon azul ciano_147"
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 33
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4f08d9b1b025a50800000000000000
+      internalID: 6508276624738284711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Bot\xE3o futurista em neon azul ciano_0": 3702446174422156087
+      "Bot\xE3o futurista em neon azul ciano_1": 861260990165711567
+      "Bot\xE3o futurista em neon azul ciano_10": 5214229813991226695
+      "Bot\xE3o futurista em neon azul ciano_100": -2866819720352231048
+      "Bot\xE3o futurista em neon azul ciano_101": 1876842030276863261
+      "Bot\xE3o futurista em neon azul ciano_102": 1780108371129674280
+      "Bot\xE3o futurista em neon azul ciano_103": -6200814096890050390
+      "Bot\xE3o futurista em neon azul ciano_104": -2520877092518549265
+      "Bot\xE3o futurista em neon azul ciano_105": -2243807945824408134
+      "Bot\xE3o futurista em neon azul ciano_106": 1734911007488786825
+      "Bot\xE3o futurista em neon azul ciano_107": -4617548636859864411
+      "Bot\xE3o futurista em neon azul ciano_108": -3292184241247092676
+      "Bot\xE3o futurista em neon azul ciano_109": 8532972393286179101
+      "Bot\xE3o futurista em neon azul ciano_11": -5116597089518052092
+      "Bot\xE3o futurista em neon azul ciano_110": 1469398346695447712
+      "Bot\xE3o futurista em neon azul ciano_111": 4854958923633761612
+      "Bot\xE3o futurista em neon azul ciano_112": -6146527270593149291
+      "Bot\xE3o futurista em neon azul ciano_113": -6730925261702769339
+      "Bot\xE3o futurista em neon azul ciano_114": -7891228175590330254
+      "Bot\xE3o futurista em neon azul ciano_115": 4099172568383515347
+      "Bot\xE3o futurista em neon azul ciano_116": -7471806939723522063
+      "Bot\xE3o futurista em neon azul ciano_117": -5737626943065336086
+      "Bot\xE3o futurista em neon azul ciano_118": 8988983232769438968
+      "Bot\xE3o futurista em neon azul ciano_119": -6681157279646174708
+      "Bot\xE3o futurista em neon azul ciano_12": 6432344240834124003
+      "Bot\xE3o futurista em neon azul ciano_120": 2629591704205269654
+      "Bot\xE3o futurista em neon azul ciano_121": -5285571628335974283
+      "Bot\xE3o futurista em neon azul ciano_122": 6666533882060066751
+      "Bot\xE3o futurista em neon azul ciano_123": -1541340752537366121
+      "Bot\xE3o futurista em neon azul ciano_124": 5711356339299577539
+      "Bot\xE3o futurista em neon azul ciano_125": 9193449582944619176
+      "Bot\xE3o futurista em neon azul ciano_126": 1852056011321576011
+      "Bot\xE3o futurista em neon azul ciano_127": 4160141167688637261
+      "Bot\xE3o futurista em neon azul ciano_128": 6842208249317550388
+      "Bot\xE3o futurista em neon azul ciano_129": 7396491340898064071
+      "Bot\xE3o futurista em neon azul ciano_13": -4512938356624772715
+      "Bot\xE3o futurista em neon azul ciano_130": 8437489796165010064
+      "Bot\xE3o futurista em neon azul ciano_131": -4064314839642387755
+      "Bot\xE3o futurista em neon azul ciano_132": -6978663721636044701
+      "Bot\xE3o futurista em neon azul ciano_133": 6776643802403673009
+      "Bot\xE3o futurista em neon azul ciano_134": -129722728344273392
+      "Bot\xE3o futurista em neon azul ciano_135": 8240485237498316991
+      "Bot\xE3o futurista em neon azul ciano_136": 6894996350075303058
+      "Bot\xE3o futurista em neon azul ciano_137": -5507296717477046396
+      "Bot\xE3o futurista em neon azul ciano_138": 5212732131001647142
+      "Bot\xE3o futurista em neon azul ciano_139": -8676636100013730502
+      "Bot\xE3o futurista em neon azul ciano_14": 1406814283778039341
+      "Bot\xE3o futurista em neon azul ciano_140": -294902099888650270
+      "Bot\xE3o futurista em neon azul ciano_141": -6592319836861143775
+      "Bot\xE3o futurista em neon azul ciano_142": 4374249361021717564
+      "Bot\xE3o futurista em neon azul ciano_143": 8140921107870460446
+      "Bot\xE3o futurista em neon azul ciano_144": 6643103716953201711
+      "Bot\xE3o futurista em neon azul ciano_145": -6429229916084919187
+      "Bot\xE3o futurista em neon azul ciano_146": -3290261617588074487
+      "Bot\xE3o futurista em neon azul ciano_147": 6508276624738284711
+      "Bot\xE3o futurista em neon azul ciano_15": 2614010615028977777
+      "Bot\xE3o futurista em neon azul ciano_16": 6577570009658669668
+      "Bot\xE3o futurista em neon azul ciano_17": -1383495522925310546
+      "Bot\xE3o futurista em neon azul ciano_18": 4279638336187138097
+      "Bot\xE3o futurista em neon azul ciano_19": 680752220386670603
+      "Bot\xE3o futurista em neon azul ciano_2": -273306339418008746
+      "Bot\xE3o futurista em neon azul ciano_20": -786567429444320923
+      "Bot\xE3o futurista em neon azul ciano_21": 533187279695959836
+      "Bot\xE3o futurista em neon azul ciano_22": 6614838141577751901
+      "Bot\xE3o futurista em neon azul ciano_23": -4166579123955824628
+      "Bot\xE3o futurista em neon azul ciano_24": 7822129972997883860
+      "Bot\xE3o futurista em neon azul ciano_25": -5962093487668554815
+      "Bot\xE3o futurista em neon azul ciano_26": -6409388516179556390
+      "Bot\xE3o futurista em neon azul ciano_27": -3199172470839080043
+      "Bot\xE3o futurista em neon azul ciano_28": 1352351725545295724
+      "Bot\xE3o futurista em neon azul ciano_29": -7108366885245866869
+      "Bot\xE3o futurista em neon azul ciano_3": 1965652279091441942
+      "Bot\xE3o futurista em neon azul ciano_30": 7609381090350078462
+      "Bot\xE3o futurista em neon azul ciano_31": -4146430815950525076
+      "Bot\xE3o futurista em neon azul ciano_32": -3567637736480826334
+      "Bot\xE3o futurista em neon azul ciano_33": -2172326983460034066
+      "Bot\xE3o futurista em neon azul ciano_34": 4704977238407235334
+      "Bot\xE3o futurista em neon azul ciano_35": -4760282741788776896
+      "Bot\xE3o futurista em neon azul ciano_36": -3689552585142510411
+      "Bot\xE3o futurista em neon azul ciano_37": 1414860488473649103
+      "Bot\xE3o futurista em neon azul ciano_38": 8559503092578768118
+      "Bot\xE3o futurista em neon azul ciano_39": -8048939056427468782
+      "Bot\xE3o futurista em neon azul ciano_4": -3546183040432695995
+      "Bot\xE3o futurista em neon azul ciano_40": 722806488229857008
+      "Bot\xE3o futurista em neon azul ciano_41": -2058341100755009388
+      "Bot\xE3o futurista em neon azul ciano_42": -8326653011536430451
+      "Bot\xE3o futurista em neon azul ciano_43": 6337497092514466712
+      "Bot\xE3o futurista em neon azul ciano_44": 5069423825790501096
+      "Bot\xE3o futurista em neon azul ciano_45": 2716596791177631006
+      "Bot\xE3o futurista em neon azul ciano_46": 4419698045450709123
+      "Bot\xE3o futurista em neon azul ciano_47": 4396128666699980335
+      "Bot\xE3o futurista em neon azul ciano_48": -4110222318908509028
+      "Bot\xE3o futurista em neon azul ciano_49": -1369769153020810488
+      "Bot\xE3o futurista em neon azul ciano_5": -8485691615645827492
+      "Bot\xE3o futurista em neon azul ciano_50": 4056826734836085007
+      "Bot\xE3o futurista em neon azul ciano_51": -1412912058444950486
+      "Bot\xE3o futurista em neon azul ciano_52": 4061209090690524975
+      "Bot\xE3o futurista em neon azul ciano_53": 3948267917646768483
+      "Bot\xE3o futurista em neon azul ciano_54": -8066009070231746700
+      "Bot\xE3o futurista em neon azul ciano_55": 7988634937585861677
+      "Bot\xE3o futurista em neon azul ciano_56": -8603269837808408958
+      "Bot\xE3o futurista em neon azul ciano_57": 868318508457833844
+      "Bot\xE3o futurista em neon azul ciano_58": 5068898349422016227
+      "Bot\xE3o futurista em neon azul ciano_59": -1264955467820220499
+      "Bot\xE3o futurista em neon azul ciano_6": -956467582246264757
+      "Bot\xE3o futurista em neon azul ciano_60": -2754183067386025863
+      "Bot\xE3o futurista em neon azul ciano_61": -2076631803487994992
+      "Bot\xE3o futurista em neon azul ciano_62": -3566524449175229474
+      "Bot\xE3o futurista em neon azul ciano_63": -1076475161728020118
+      "Bot\xE3o futurista em neon azul ciano_64": 1308030361430016051
+      "Bot\xE3o futurista em neon azul ciano_65": 8075192591938362186
+      "Bot\xE3o futurista em neon azul ciano_66": 1329907928054450747
+      "Bot\xE3o futurista em neon azul ciano_67": -4366317565018148617
+      "Bot\xE3o futurista em neon azul ciano_68": -1542569893200368684
+      "Bot\xE3o futurista em neon azul ciano_69": 5593110209143026564
+      "Bot\xE3o futurista em neon azul ciano_7": 4244578320275218316
+      "Bot\xE3o futurista em neon azul ciano_70": 5055764273663963839
+      "Bot\xE3o futurista em neon azul ciano_71": 6874029588840372207
+      "Bot\xE3o futurista em neon azul ciano_72": 9138726683601153496
+      "Bot\xE3o futurista em neon azul ciano_73": 309097310500399522
+      "Bot\xE3o futurista em neon azul ciano_74": -6641259565198773470
+      "Bot\xE3o futurista em neon azul ciano_75": -3055026194340433472
+      "Bot\xE3o futurista em neon azul ciano_76": 2915943851993757327
+      "Bot\xE3o futurista em neon azul ciano_77": 3839922863945459517
+      "Bot\xE3o futurista em neon azul ciano_78": 9023723507429203074
+      "Bot\xE3o futurista em neon azul ciano_79": -5985074672580594989
+      "Bot\xE3o futurista em neon azul ciano_8": -1747322396677378522
+      "Bot\xE3o futurista em neon azul ciano_80": 246723859775759763
+      "Bot\xE3o futurista em neon azul ciano_81": -4488073345914767984
+      "Bot\xE3o futurista em neon azul ciano_82": 7969516099382588154
+      "Bot\xE3o futurista em neon azul ciano_83": -8092119052571739232
+      "Bot\xE3o futurista em neon azul ciano_84": -4413331815676064413
+      "Bot\xE3o futurista em neon azul ciano_85": 8057988678679678474
+      "Bot\xE3o futurista em neon azul ciano_86": 1571955800160806373
+      "Bot\xE3o futurista em neon azul ciano_87": -7720720785051167772
+      "Bot\xE3o futurista em neon azul ciano_88": -9014830292832479013
+      "Bot\xE3o futurista em neon azul ciano_89": 1082587984839110916
+      "Bot\xE3o futurista em neon azul ciano_9": -2222572625518804793
+      "Bot\xE3o futurista em neon azul ciano_90": -2029944239152911552
+      "Bot\xE3o futurista em neon azul ciano_91": -5157959175631276504
+      "Bot\xE3o futurista em neon azul ciano_92": -5994148527128506204
+      "Bot\xE3o futurista em neon azul ciano_93": -1612374347672973155
+      "Bot\xE3o futurista em neon azul ciano_94": -7844841046138034974
+      "Bot\xE3o futurista em neon azul ciano_95": 5558183107091962239
+      "Bot\xE3o futurista em neon azul ciano_96": 8573411009452142959
+      "Bot\xE3o futurista em neon azul ciano_97": 2369397032847360244
+      "Bot\xE3o futurista em neon azul ciano_98": -7176391380327707824
+      "Bot\xE3o futurista em neon azul ciano_99": -8164414576831203097
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
