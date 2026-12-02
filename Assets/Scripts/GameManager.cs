@@ -1,39 +1,65 @@
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class GameManager : MonoBehaviour
 {
-    public static GameManager instancia { private set; get; }
+    public static GameManager instancia { get; private set; }
     public int orbesColetadas;
-    private int fase_atual = 0;
-    private bool trocandoFase = false;
-
     [SerializeField] private Text titulo;
     [SerializeField] private GameObject menuOpcoes;
-    [SerializeField] private List<Fase> fases;
+    [SerializeField] private AudioSource musica;
+    private Text painel;
+    private bool trocandoFase;
+    private bool venceu;
+    private string aviso = "";
+    private float fimAviso;
+    private const int meta = 5;
 
     void Awake()
     {
-        if (instancia != null && instancia != this)
-        {
-            Destroy(gameObject);
-            return;
-        }
         instancia = this;
-        DontDestroyOnLoad(gameObject);
+        SceneManager.sceneLoaded += AoCarregar;
+        if (musica != null) musica.volume = PlayerPrefs.GetFloat("volumeMusica", 0.35f);
     }
 
-    void Start()
+    void OnDestroy()
     {
+        SceneManager.sceneLoaded -= AoCarregar;
+        if (instancia == this) instancia = null;
+    }
+
+    void AoCarregar(Scene cena, LoadSceneMode modo)
+    {
+        trocandoFase = false;
+        GameObject objeto = GameObject.Find("Contador de baterias");
+        painel = objeto == null ? null : objeto.GetComponent<Text>();
+        GameObject opcoes = GameObject.Find("MenuOpções");
+        if (opcoes != null) menuOpcoes = opcoes;
         if (menuOpcoes != null) menuOpcoes.SetActive(false);
+        AtualizarPainel();
+    }
+
+    void Update()
+    {
+        if (fimAviso > 0 && Time.time >= fimAviso)
+        {
+            fimAviso = 0;
+            aviso = "";
+            AtualizarPainel();
+        }
+    }
+
+    void AtualizarPainel()
+    {
+        if (painel != null)
+            painel.text = "FASE " + SceneManager.GetActiveScene().buildIndex + "   |   BATERIAS " + orbesColetadas + "/" + meta + "\n" + aviso;
     }
 
     public void ColetarOrbe()
     {
-        if (orbesColetadas < 5) orbesColetadas++;
-        Debug.Log("Baterias: " + orbesColetadas + "/5");
+        orbesColetadas = Mathf.Min(meta, orbesColetadas + 1);
+        AtualizarPainel();
     }
 
     public void ColetarBateria()
@@ -44,66 +70,98 @@ public class GameManager : MonoBehaviour
     public void TrocarDeFase()
     {
         if (trocandoFase) return;
-        if (orbesColetadas < 5)
+        if (orbesColetadas < meta)
         {
-            Debug.Log("Ainda faltam " + (5 - orbesColetadas) + " baterias.");
+            aviso = "Ainda faltam " + (meta - orbesColetadas) + " baterias!";
+            fimAviso = Time.time + 3f;
+            AtualizarPainel();
             return;
         }
-
-        if (fases == null || fase_atual + 1 >= fases.Count)
-        {
-            Vitoria();
-            return;
-        }
-
-        string proxima = fases[fase_atual + 1].nome;
-        if (!Application.CanStreamedLevelBeLoaded(proxima))
+        int proxima = SceneManager.GetActiveScene().buildIndex + 1;
+        if (proxima >= SceneManager.sceneCountInBuildSettings)
         {
             Vitoria();
             return;
         }
+        Carregar(proxima);
+    }
 
+    void Carregar(int fase)
+    {
         trocandoFase = true;
-        fase_atual++;
         orbesColetadas = 0;
-        SceneManager.LoadScene(proxima);
-        trocandoFase = false;
+        aviso = "";
+        fimAviso = 0;
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(fase);
     }
 
     public void Derrota()
     {
-        if (trocandoFase) return;
-        trocandoFase = true;
-        orbesColetadas = 0;
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-        trocandoFase = false;
+        if (!trocandoFase && !venceu) Carregar(SceneManager.GetActiveScene().buildIndex);
     }
 
     public void Vitoria()
     {
-        Debug.Log("Neil conseguiu escapar!");
+        venceu = true;
+        aviso = "VOCE ESCAPOU! Pressione Enter para voltar ao menu.";
+        AtualizarPainel();
+        Time.timeScale = 0f;
     }
 
-    public void Demonstracao()
+    void LateUpdate()
     {
-        if (titulo != null) titulo.text = "SPACE ESCAPE";
+        var teclado = UnityEngine.InputSystem.Keyboard.current;
+        if (teclado == null) return;
+        if ((venceu && teclado.enterKey.wasPressedThisFrame) ||
+            (SceneManager.GetActiveScene().buildIndex > 0 && teclado.escapeKey.wasPressedThisFrame))
+        {
+            venceu = false;
+            Carregar(0);
+        }
     }
 
     public void IniciarJogo()
     {
-        orbesColetadas = 0;
-        fase_atual = 1;
-        if (menuOpcoes != null) menuOpcoes.SetActive(false);
-        SceneManager.LoadScene("Fase1");
+        venceu = false;
+        Carregar(1);
+    }
+
+    public void Demonstracao()
+    {
+        if (titulo != null) titulo.text = "PONTO CEGO";
     }
 
     public void MenuOpcoes()
     {
-        if (menuOpcoes != null) menuOpcoes.SetActive(!menuOpcoes.activeSelf);
+        if (menuOpcoes == null)
+        {
+            foreach (Transform item in FindObjectsByType<Transform>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+                if (item.name == "MenuOpções") { menuOpcoes = item.gameObject; break; }
+        }
+        if (menuOpcoes != null)
+        {
+            menuOpcoes.SetActive(!menuOpcoes.activeSelf);
+            if (menuOpcoes.activeSelf)
+            {
+                Slider volume = menuOpcoes.GetComponentInChildren<Slider>();
+                if (volume != null) volume.SetValueWithoutNotify(PlayerPrefs.GetFloat("volumeMusica", 0.35f));
+            }
+        }
     }
 
-    public void SairDoJogo()
+    public void VolumeMusica(float valor)
     {
+        if (musica != null) musica.volume = valor;
+        PlayerPrefs.SetFloat("volumeMusica", valor);
+    }
+
+public void SairDoJogo()
+    {
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
         Application.Quit();
+#endif
     }
 }

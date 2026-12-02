@@ -15,8 +15,8 @@ GameObject:
   - component: {fileID: 3479232461219741123}
   - component: {fileID: 4908447851888097813}
   - component: {fileID: 5140578036754694641}
-  - component: {fileID: -8489271295823379875}
-  m_Layer: 0
+  - component: {fileID: 830000000000000001}
+  m_Layer: 8
   m_Name: Jogador
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -33,7 +33,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 1.38, y: 0.27, z: 0}
-  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -64,7 +64,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -87,7 +87,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 9128384846270689552, guid: 69f3990107781ea449aabfb502a3da04, type: 3}
+  m_Sprite: {fileID: 8793915729297761979, guid: de857adc1f275c44dac62410aef8ca1b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -120,9 +120,9 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!61 &7097425814753985554
 BoxCollider2D:
@@ -158,7 +158,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.021477818, y: 0.2431261}
+  m_Offset: {x: 0, y: -0.12}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0}
@@ -168,7 +168,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.21511471, y: 0.48744833}
+  m_Size: {x: 0.30, y: 0.55}
   m_EdgeRadius: 0
 --- !u!114 &3479232461219741123
 MonoBehaviour:
@@ -253,7 +253,7 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &-8489271295823379875
+--- !u!114 &830000000000000001
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -262,10 +262,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 5931982860276152551}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 796774bac040f86469ef5ce46cd1795f, type: 3}
+  m_Script: {fileID: 11500000, guid: 7200a2481e7fab74791ac2cb16df6d4f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ArmaJogador
-  velocidadeTiro: 12
-  intervalo: 0.25
-  tamanhoTiro: 0.25
-  corTiro: {r: 1, g: 0.9, b: 0.2, a: 1}
+  m_EditorClassIdentifier: Assembly-CSharp::DefesaIntimidacao
+  alcance: 2
+  recarga: 10

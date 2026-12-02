@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 3872668428867069267}
   - component: {fileID: 307268876825813871}
   - component: {fileID: 1954323204144373716}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Alienigena
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -32,7 +32,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -5.67, y: 1.2566389, z: 0}
-  m_LocalScale: {x: 2.463999, y: 2.463999, z: 2.463999}
+  m_LocalScale: {x: 1.35, y: 1.35, z: 1.35}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -63,7 +63,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -84,7 +84,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 5
   m_MaskInteraction: 0
   m_Sprite: {fileID: -8049574555384637149, guid: 27bd3e830059f9d4e9d648c6d4d9d7a4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -130,7 +130,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.089313895, y: 0}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -140,7 +140,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.2023176, y: 0.734375}
+  m_Size: {x: 0.28, y: 0.40}
   m_EdgeRadius: 0
 --- !u!50 &7927225155906252411
 Rigidbody2D:
@@ -165,9 +165,9 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!95 &3872668428867069267
 Animator:
@@ -203,7 +203,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f73b4ed84832d7343bc2e97e092d7e35, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Alieniena
-  velocidade: 3
+  velocidade: 2.5
   distancia: 5
 --- !u!58 &1954323204144373716
 CircleCollider2D:
@@ -239,5 +239,5 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.024984224, y: 0}
-  m_Radius: 2.152184
+  m_Offset: {x: 0, y: 0}
+  m_Radius: 2.0
