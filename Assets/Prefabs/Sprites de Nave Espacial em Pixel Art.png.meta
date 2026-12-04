@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: 3b8307b9054f6b846870f889f0f5d08b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2496497519888818910
+    second: Sprites de Nave Espacial em Pixel Art_0
+  - first:
+      213: -5263540523088967532
+    second: Sprites de Nave Espacial em Pixel Art_1
+  - first:
+      213: 5140130451307442890
+    second: Sprites de Nave Espacial em Pixel Art_2
+  - first:
+      213: -6812759912355721338
+    second: Sprites de Nave Espacial em Pixel Art_3
+  - first:
+      213: -6101467271206420884
+    second: Sprites de Nave Espacial em Pixel Art_4
+  - first:
+      213: 229768069946970246
+    second: Sprites de Nave Espacial em Pixel Art_5
+  - first:
+      213: 6020325366825553808
+    second: Sprites de Nave Espacial em Pixel Art_6
+  - first:
+      213: -5079400320416167857
+    second: Sprites de Nave Espacial em Pixel Art_7
+  - first:
+      213: 3381408556828198707
+    second: Sprites de Nave Espacial em Pixel Art_8
+  - first:
+      213: 8111849119999501793
+    second: Sprites de Nave Espacial em Pixel Art_9
+  - first:
+      213: 3778399730970771692
+    second: Sprites de Nave Espacial em Pixel Art_10
+  - first:
+      213: -7994228771755129271
+    second: Sprites de Nave Espacial em Pixel Art_11
+  - first:
+      213: 4445442210240459809
+    second: Sprites de Nave Espacial em Pixel Art_12
+  - first:
+      213: -4613238751593824450
+    second: Sprites de Nave Espacial em Pixel Art_13
+  - first:
+      213: -7658174806991990103
+    second: Sprites de Nave Espacial em Pixel Art_14
+  - first:
+      213: 973584341851394368
+    second: Sprites de Nave Espacial em Pixel Art_15
+  - first:
+      213: 5732002391956695502
+    second: Sprites de Nave Espacial em Pixel Art_16
+  - first:
+      213: -5103635050311231304
+    second: Sprites de Nave Espacial em Pixel Art_17
+  - first:
+      213: 7662737772697982926
+    second: Sprites de Nave Espacial em Pixel Art_18
+  - first:
+      213: 5033679248558598136
+    second: Sprites de Nave Espacial em Pixel Art_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 465
+        width: 347
+        height: 434
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d12609bb8aa5dd0800000000000000
+      internalID: -2496497519888818910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 23
+        width: 346
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498886c18c524f6b0800000000000000
+      internalID: -5263540523088967532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_2
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 463
+        width: 360
+        height: 438
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac239517969655740800000000000000
+      internalID: 5140130451307442890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 149
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f040c84f63471a0800000000000000
+      internalID: -6812759912355721338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_4
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 25
+        width: 355
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6eb11308db335ba0800000000000000
+      internalID: -6101467271206420884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_5
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 27
+        width: 352
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6809aed97dc403300800000000000000
+      internalID: 229768069946970246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_6
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 464
+        width: 350
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f09e9260e7c8350800000000000000
+      internalID: 6020325366825553808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_7
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 0
+        width: 353
+        height: 900
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48c69502585289b0800000000000000
+      internalID: -5079400320416167857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_8
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 274
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337063eba2d2dee20800000000000000
+      internalID: 3381408556828198707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_9
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 305
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5a225dbc3139070800000000000000
+      internalID: 8111849119999501793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_10
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 361
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0c1f759829f6430800000000000000
+      internalID: 3778399730970771692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_11
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 340
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946045e894bce0190800000000000000
+      internalID: -7994228771755129271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_12
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 433
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124f8e2232261bd30800000000000000
+      internalID: 4445442210240459809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_13
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 352
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ffe232ccb7affb0800000000000000
+      internalID: -4613238751593824450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_14
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 59
+        width: 300
+        height: 818
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a295697692b8b590800000000000000
+      internalID: -7658174806991990103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_15
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 288
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0415fe6fccdd28d00800000000000000
+      internalID: 973584341851394368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_16
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 359
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec9a4485ec92c8f40800000000000000
+      internalID: 5732002391956695502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_17
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 375
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b857f246fe3c29b0800000000000000
+      internalID: -5103635050311231304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_18
+      rect:
+        serializedVersion: 2
+        x: 1464
+        y: 128
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec791a4c763875a60800000000000000
+      internalID: 7662737772697982926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprites de Nave Espacial em Pixel Art_19
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 841
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f727936b983bd540800000000000000
+      internalID: 5033679248558598136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sprites de Nave Espacial em Pixel Art_0: -2496497519888818910
+      Sprites de Nave Espacial em Pixel Art_1: -5263540523088967532
+      Sprites de Nave Espacial em Pixel Art_10: 3778399730970771692
+      Sprites de Nave Espacial em Pixel Art_11: -7994228771755129271
+      Sprites de Nave Espacial em Pixel Art_12: 4445442210240459809
+      Sprites de Nave Espacial em Pixel Art_13: -4613238751593824450
+      Sprites de Nave Espacial em Pixel Art_14: -7658174806991990103
+      Sprites de Nave Espacial em Pixel Art_15: 973584341851394368
+      Sprites de Nave Espacial em Pixel Art_16: 5732002391956695502
+      Sprites de Nave Espacial em Pixel Art_17: -5103635050311231304
+      Sprites de Nave Espacial em Pixel Art_18: 7662737772697982926
+      Sprites de Nave Espacial em Pixel Art_19: 5033679248558598136
+      Sprites de Nave Espacial em Pixel Art_2: 5140130451307442890
+      Sprites de Nave Espacial em Pixel Art_3: -6812759912355721338
+      Sprites de Nave Espacial em Pixel Art_4: -6101467271206420884
+      Sprites de Nave Espacial em Pixel Art_5: 229768069946970246
+      Sprites de Nave Espacial em Pixel Art_6: 6020325366825553808
+      Sprites de Nave Espacial em Pixel Art_7: -5079400320416167857
+      Sprites de Nave Espacial em Pixel Art_8: 3381408556828198707
+      Sprites de Nave Espacial em Pixel Art_9: 8111849119999501793
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
