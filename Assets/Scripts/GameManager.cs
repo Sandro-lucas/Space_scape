@@ -99,11 +99,7 @@ public class GameManager : MonoBehaviour
             return;
         }
         int proxima = SceneManager.GetActiveScene().buildIndex + 1;
-        if (proxima >= SceneManager.sceneCountInBuildSettings)
-        {
-            Vitoria();
-            return;
-        }
+       
         Carregar(proxima);
     }
 
@@ -123,13 +119,7 @@ public class GameManager : MonoBehaviour
         if (!trocandoFase && !venceu) Carregar(SceneManager.GetActiveScene().buildIndex);
     }
 
-    public void Vitoria()
-    {
-        venceu = true;
-        aviso = "VOCE ESCAPOU! Pressione Enter para voltar ao menu.";
-        AtualizarPainel();
-        Time.timeScale = 0f;
-    }
+   
 
     void LateUpdate()
     {
