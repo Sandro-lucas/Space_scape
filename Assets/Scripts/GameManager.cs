@@ -15,6 +15,7 @@ public class GameManager : MonoBehaviour
     private string aviso = "";
     private float fimAviso;
     private const int meta = 5;
+    public bool EstaCarregandoBateria { get; private set; }
 
     void Awake()
     {
@@ -32,6 +33,7 @@ public class GameManager : MonoBehaviour
     void AoCarregar(Scene cena, LoadSceneMode modo)
     {
         trocandoFase = false;
+        EstaCarregandoBateria = false;
         GameObject objeto = GameObject.Find("Contador de baterias");
         painel = objeto == null ? null : objeto.GetComponent<Text>();
         GameObject opcoes = GameObject.Find("MenuOpções");
@@ -53,7 +55,7 @@ public class GameManager : MonoBehaviour
     void AtualizarPainel()
     {
         if (painel != null)
-            painel.text = "FASE " + SceneManager.GetActiveScene().buildIndex + "   |   BATERIAS " + orbesColetadas + "/" + meta + "\n" + aviso;
+            painel.text = "FASE " + SceneManager.GetActiveScene().buildIndex + "   |   ENTREGUES " + orbesColetadas + "/" + meta + "   |   CARREGANDO " + (EstaCarregandoBateria ? "1/1" : "0/1") + "\n" + aviso;
     }
 
     public void ColetarOrbe()
@@ -67,9 +69,28 @@ public class GameManager : MonoBehaviour
         ColetarOrbe();
     }
 
+    public void ColetarBateria(GameObject bateria)
+    {
+        if (EstaCarregandoBateria || bateria == null || !bateria.activeSelf) return;
+        EstaCarregandoBateria = true;
+        bateria.SetActive(false);
+        aviso = "Leve a bateria ate a saida!";
+        fimAviso = Time.time + 2f;
+        AtualizarPainel();
+    }
+
+    public bool EntregarBateria()
+    {
+        if (!EstaCarregandoBateria) return false;
+        EstaCarregandoBateria = false;
+        ColetarOrbe();
+        return true;
+    }
+
     public void TrocarDeFase()
     {
         if (trocandoFase) return;
+        EntregarBateria();
         if (orbesColetadas < meta)
         {
             aviso = "Ainda faltam " + (meta - orbesColetadas) + " baterias!";
@@ -90,6 +111,7 @@ public class GameManager : MonoBehaviour
     {
         trocandoFase = true;
         orbesColetadas = 0;
+        EstaCarregandoBateria = false;
         aviso = "";
         fimAviso = 0;
         Time.timeScale = 1f;

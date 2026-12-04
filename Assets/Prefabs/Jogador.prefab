@@ -184,7 +184,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Jogador
   velocidade: 5
   rig: {fileID: 3807531070101176335}
-  animador: {fileID: 0}
+  animador: {fileID: 5140578036754694641}
+  animacoesComBateria: {fileID: 22100000, guid: 59651e844f894894b492bdc0f76a6a15, type: 2}
 --- !u!114 &4908447851888097813
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: JogadorComBateria
+  m_Controller: {fileID: 9100000, guid: 760b88f98b50a254c840c71836c84650, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: a09e6d670bef33d45882671f1aef3fb6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4386f44f75bf4b43a7e6893150e46d9c, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: bb2c854f07641204fb1c852e0156e9cc, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ae02607a7c88431bbb7093eb8a9725ec, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 119c228c3689af6428865534252bd40d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: a49f78bbf0e14f37bc62ae3d894aedde, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cd88ae95204d9704dba8a59939ac3be1, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9a9e490411fd4aa1b0df9da729e9ecd5, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 6cb62883ad53eda468173962b0a2aa62, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 532e319fdf1642bcba17b9a5518bfd4b, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: fb0d6a16905218d44bbafc23a0bf37da, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ef3efd469afe4f33adafbe157cc56338, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d325fadbe2d927e4dbddee5e033451f7, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 32d70314b48d4d5caeaaafd9e159cda4, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: b7145a117bdb78c43837bc29fa356002, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 84008c3e550d4e559302f7d45f29d8ea, type: 2}

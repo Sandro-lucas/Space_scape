@@ -6,6 +6,9 @@ public class Jogador : MonoBehaviour
     public int velocidade = 5;
     public Rigidbody2D rig;
     public Animator animador;
+    [SerializeField] private AnimatorOverrideController animacoesComBateria;
+    private RuntimeAnimatorController animacoesNormais;
+    private bool visualCarregando;
     private Vector2 direcao;
     private Vector2 ultimaDirecao = Vector2.down;
 
@@ -13,11 +16,18 @@ public class Jogador : MonoBehaviour
     {
         rig = GetComponent<Rigidbody2D>();
         animador = GetComponent<Animator>();
+        animacoesNormais = animador.runtimeAnimatorController;
     }
 
     void Update()
     {
         if (direcao != Vector2.zero) ultimaDirecao = direcao;
+        bool carregando = GameManager.instancia != null && GameManager.instancia.EstaCarregandoBateria;
+        if (carregando != visualCarregando && animacoesComBateria != null)
+        {
+            animador.runtimeAnimatorController = carregando ? animacoesComBateria : animacoesNormais;
+            visualCarregando = carregando;
+        }
         animador.SetFloat("eixoX", ultimaDirecao.x);
         animador.SetFloat("eixoY", ultimaDirecao.y);
         animador.SetBool("correndo", direcao != Vector2.zero);
@@ -38,8 +48,7 @@ public class Jogador : MonoBehaviour
         if (GameManager.instancia == null) return;
         if (obj.CompareTag("orbe"))
         {
-            GameManager.instancia.ColetarOrbe();
-            Destroy(obj.gameObject);
+            GameManager.instancia.ColetarBateria(obj.gameObject);
         }
         if (obj.CompareTag("Finish")) GameManager.instancia.TrocarDeFase();
     }
